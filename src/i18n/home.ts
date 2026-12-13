@@ -43,7 +43,7 @@ export const home: Record<Lang, HomeCopy> = {
       'The One Sudoku home screen on iPhone in dark mode, showing the Daily Challenge and the Classic, Killer, and Rescue play modes.',
     schema: {
       description:
-        'A clean, free offline sudoku app for iPhone, iPad, and Android: brain number games with Classic, Killer, and Rescue modes, a daily challenge, smart notes, and unlimited offline puzzles.',
+        'A clean, free offline sudoku app for iPhone, iPad, and Android: number games with Classic, Killer, and Rescue modes, a daily challenge, smart notes, and unlimited offline puzzles.',
       features: [
         'Classic sudoku with six difficulty levels (Easy, Medium, Hard, Expert, Master, Extreme)',
         'Killer sudoku and Rescue mode',
@@ -131,7 +131,7 @@ export const home: Record<Lang, HomeCopy> = {
       'iPhone’da koyu temada One Sudoku ana ekranı: Günlük Bulmaca ile Klasik, Killer ve Kurtarma modları.',
     schema: {
       description:
-        'iPhone, iPad ve Android için sade, ücretsiz ve internetsiz bir sudoku uygulaması: Klasik, Killer ve Kurtarma modlarıyla zeka ve sayı oyunları, Günlük Bulmaca, akıllı notlar ve sınırsız internetsiz bulmaca.',
+        'iPhone, iPad ve Android için sade, ücretsiz ve internetsiz bir sudoku uygulaması: Klasik, Killer ve Kurtarma modlarıyla sayı oyunları, Günlük Bulmaca, akıllı notlar ve sınırsız internetsiz bulmaca.',
       features: [
         'Altı zorluk seviyeli klasik sudoku (Kolay, Orta, Zor, Uzman, Usta, Ekstrem)',
         'Killer Sudoku ve Sudoku Kurtarma modu',
@@ -303,7 +303,7 @@ export const home: Record<Lang, HomeCopy> = {
       'Der Startbildschirm von One Sudoku auf dem iPhone im Dunkelmodus mit der täglichen Herausforderung und den Modi Klassisch, Killer und Rettung.',
     schema: {
       description:
-        'Eine klare, kostenlose Offline-Sudoku-App für iPhone, iPad und Android: Denk- und Zahlenspiele mit den Modi Klassisch, Killer und Rettung, einer täglichen Herausforderung, smarten Notizen und unbegrenzt Rätseln offline.',
+        'Eine klare, kostenlose Offline-Sudoku-App für iPhone, iPad und Android: Zahlenspiele mit den Modi Klassisch, Killer und Rettung, einer täglichen Herausforderung, smarten Notizen und unbegrenzt Rätseln offline.',
       features: [
         'Klassisches Sudoku in sechs Stufen (Leicht, Mittel, Schwer, Experte, Meister, Extrem)',
         'Killer-Sudoku und Sudoku-Rettung',

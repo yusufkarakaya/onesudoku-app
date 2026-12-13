@@ -10,7 +10,7 @@ export const GET: APIRoute = async () => {
 
   const body = `# One Sudoku
 
-> One Sudoku is a free, offline sudoku app for iPhone, iPad, and Android. Brain number games: Classic, Killer, and Rescue sudoku, a daily challenge, and unlimited offline puzzles, with no account required.
+> One Sudoku is a free, offline sudoku app for iPhone, iPad, and Android. Sudoku and number games: Classic, Killer, and Rescue sudoku, a daily challenge, and unlimited offline puzzles, with no account required.
 
 Key facts:
 
