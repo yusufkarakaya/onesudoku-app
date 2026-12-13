@@ -63,6 +63,6 @@ In the order the grader tries them:
 
 Know these eleven and you can solve every classic puzzle in the app without a hint. [Learn Sudoku](/blog/learn-sudoku/) walks through them level by level.
 
-## Killer and Haunted Manor
+## Killer Sudoku
 
-The same principle grades the other modes. [Killer Sudoku](/blog/killer-sudoku-rules/) boards are graded by whether they need only cage sums and singles, the rule of 45, or the rule of 45 across two lines plus pairs. [Haunted Manor](/blog/haunted-manor-ghost-puzzle/) boards are proven to have one answer reachable by reasoning before they ship.
+The same principle grades Killer. [Killer Sudoku](/blog/killer-sudoku-rules/) boards are graded by whether they need only cage sums and singles, the rule of 45, or the rule of 45 across two lines plus pairs, and every board is proven to have one answer reachable by reasoning before it ships.

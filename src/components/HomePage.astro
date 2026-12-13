@@ -23,7 +23,6 @@ const alternates = everyLanguage('/');
 const pageUrl = `${SITE_URL}${localizePath('/', lang)}`;
 const playUrl = playStoreUrl(lang);
 const learnGuide = await localizedPostPath('learn-sudoku', lang);
-const manorGuide = await localizedPostPath('haunted-manor-ghost-puzzle', lang);
 
 // Real app screenshots. Drives both the gallery below and SoftwareApplication.screenshot,
 // so the alt text a reader gets and the schema a crawler gets can never diverge.
@@ -103,22 +102,6 @@ const howToCells = Array.from({ length: 81 }, (_, i) => {
   return { num, cls };
 });
 
-// Illustrative 6×6 manor for the Haunted Manor section, in the app's night
-// palette (src/theme/manor.ts in the app repo). It is a real solution: one ghost
-// per row, column and room, and no two ghosts touching.
-const manorRoomColors = ['#6F60A3', '#AF6D3E', '#5C8A6A', '#5073A9', '#9E6180', '#498D94'];
-const manorRooms = [
-  [0, 0, 0, 1, 1, 2],
-  [0, 0, 1, 1, 2, 2],
-  [3, 0, 4, 1, 2, 2],
-  [3, 3, 4, 4, 5, 2],
-  [3, 4, 4, 5, 5, 5],
-  [3, 3, 4, 5, 5, 5],
-];
-const manorGhostCol = [1, 3, 5, 0, 2, 4];
-const manorCells = manorRooms.flatMap((row, r) =>
-  row.map((room, c) => ({ color: manorRoomColors[room], ghost: manorGhostCol[r] === c })),
-);
 ---
 
 <Layout title={c.meta.title} description={c.meta.description} lang={lang} alternates={alternates}>
@@ -214,47 +197,6 @@ const manorCells = manorRooms.flatMap((row, r) =>
         </li>
       ))}
     </ul>
-  </section>
-
-  <!-- Haunted Manor: the Halloween game on the Play hub -->
-  <section class="bg-[#17142A] py-16 sm:py-24 px-6 overflow-hidden">
-    <div class="max-w-5xl mx-auto grid lg:grid-cols-2 gap-12 lg:gap-16 items-center">
-      <div class="text-center lg:text-left">
-        <span class="inline-flex items-center gap-2 bg-[#F28C28]/15 border border-[#F28C28]/40 rounded-full px-4 py-1.5 mb-6 text-[#F28C28] text-xs sm:text-sm font-semibold">
-          <span class="w-2 h-2 bg-[#F28C28] rounded-full animate-pulse"></span>
-          {c.manor.badge}
-        </span>
-        <h2 class="text-3xl sm:text-4xl font-bold text-[#EEE8F6] mb-4">{c.manor.title}</h2>
-        <p class="text-[#B8B0D2] text-lg leading-relaxed mb-6 max-w-xl mx-auto lg:mx-0">
-          {c.manor.body}
-        </p>
-        <ul class="space-y-3 text-[#DDD5EC] text-left max-w-md mx-auto lg:mx-0">
-          {c.manor.points.map((point) => (
-            <li class="flex gap-3"><span class="text-[#F28C28] font-bold" aria-hidden="true">✓</span>{point}</li>
-          ))}
-        </ul>
-        <a href={manorGuide} class="inline-flex items-center gap-2 mt-8 text-[#F28C28] hover:text-[#F5A65B] font-semibold transition-colors">
-          {c.manor.link}
-          <span aria-hidden="true">→</span>
-        </a>
-      </div>
-
-      <div class="mx-auto w-full max-w-xs sm:max-w-sm" role="img" aria-label={c.manor.gridLabel}>
-        <div class="grid grid-cols-6 gap-1 p-2 rounded-3xl bg-[#0F0D1C] shadow-2xl shadow-black/40">
-          {manorCells.map((cell) => (
-            <div class="aspect-square rounded-md flex items-center justify-center" style={`background-color: ${cell.color}`}>
-              {cell.ghost && (
-                <svg class="w-3/5 h-3/5 drop-shadow" viewBox="0 0 24 24" aria-hidden="true">
-                  <path fill="#F4EEF8" d="M12 2a8 8 0 0 0-8 8v11.5l2.7-2 2.6 2 2.7-2 2.7 2 2.6-2 2.7 2V10a8 8 0 0 0-8-8z"/>
-                  <circle cx="9.3" cy="10.5" r="1.4" fill="#17142A"/>
-                  <circle cx="14.7" cy="10.5" r="1.4" fill="#17142A"/>
-                </svg>
-              )}
-            </div>
-          ))}
-        </div>
-      </div>
-    </div>
   </section>
 
   <!-- Features -->

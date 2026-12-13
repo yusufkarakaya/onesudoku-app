@@ -17,7 +17,6 @@ interface HomeCopy {
   screenshotAlt: string;
   schema: { description: string; features: string[] };
   trust: { label: string; sub: string }[];
-  manor: { badge: string; title: string; body: string; points: string[]; link: string; gridLabel: string };
   features: { title: string; sub: string; items: { title: string; body: string }[] };
   inside: { title: string; sub: string; points: { title: string; body: string }[] };
   howTo: { eyebrow: string; title: string; body: string; rules: string[]; link: string };
@@ -41,14 +40,13 @@ export const home: Record<Lang, HomeCopy> = {
       body: 'A free, offline sudoku app for iPhone, iPad, and Android: a few quiet minutes with one puzzle and nothing else competing for your attention. Classic, Killer, and Rescue sudoku, a daily challenge, and unlimited puzzles with no Wi‑Fi — no account and no clutter.',
     },
     screenshotAlt:
-      'The One Sudoku home screen on iPhone in dark mode, showing the Haunted Manor puzzle, the Daily Challenge with a 7-day streak, and the Classic and Killer play modes.',
+      'The One Sudoku home screen on iPhone in dark mode, showing the Daily Challenge and the Classic, Killer, and Rescue play modes.',
     schema: {
       description:
-        'A clean, free offline sudoku app for iPhone, iPad, and Android with Classic, Killer, and Rescue modes, the Haunted Manor Halloween puzzle, a daily challenge, smart notes, and unlimited offline puzzles.',
+        'A clean, free offline sudoku app for iPhone, iPad, and Android: brain number games with Classic, Killer, and Rescue modes, a daily challenge, smart notes, and unlimited offline puzzles.',
       features: [
-        'Classic sudoku with four difficulty levels (Easy, Medium, Hard, Expert)',
+        'Classic sudoku with six difficulty levels (Easy, Medium, Hard, Expert, Master, Extreme)',
         'Killer sudoku and Rescue mode',
-        'Haunted Manor, a Halloween ghost-placing logic puzzle',
         'Daily challenge with streaks',
         'Unlimited offline puzzles',
         'Candidate notes, unlimited undo, auto-save',
@@ -65,23 +63,11 @@ export const home: Record<Lang, HomeCopy> = {
       { label: 'Works fully offline', sub: 'Puzzles made on your device' },
       { label: 'iPhone, iPad & Android', sub: 'Same app on every screen' },
     ],
-    manor: {
-      badge: 'New for Halloween',
-      title: 'Haunted Manor',
-      body: 'A spooky logic puzzle that lives right next to your sudoku. Hide one ghost on every floor, in every hall and in every room — and no two ghosts may touch, not even diagonally.',
-      points: [
-        'Three sizes: Cottage, Manor, and Castle',
-        'Solvable by logic alone, never by guessing',
-        'No timer, no rush — hints point to your next step',
-      ],
-      link: 'How to solve Haunted Manor',
-      gridLabel: 'A solved 6×6 Haunted Manor: six coloured rooms, each holding one ghost.',
-    },
     features: {
       title: 'Built for sudoku lovers',
       sub: 'Every detail is designed to keep you focused on what matters — solving the puzzle.',
       items: [
-        { title: 'Classic, Killer & Rescue sudoku', body: 'Classic 9×9 from Easy to Expert, Killer’s sum cages, and Rescue, where you take over a badly solved puzzle and save it.' },
+        { title: 'Classic, Killer & Rescue sudoku', body: 'Classic 9×9 from Easy to Extreme, Killer’s sum cages, and Rescue, where you take over a badly solved puzzle and save it.' },
         { title: 'One sudoku a day', body: 'The Daily Challenge: a fresh puzzle every day, the same for every player worldwide. Build your streak one solve at a time.' },
         { title: 'Clean design, dark mode', body: 'Light or dark, following your phone. Ads never interrupt a puzzle, and there is no forced sign-up.' },
         { title: 'Play offline, no Wi‑Fi needed', body: 'Puzzles are generated on your device. Play anywhere — on a plane, underground, or off the grid — no connection needed.' },
@@ -93,7 +79,7 @@ export const home: Record<Lang, HomeCopy> = {
       title: 'A look inside',
       sub: 'The same clean interface on iPhone, iPad, and Android.',
       points: [
-        { title: 'Three ways to play', body: 'Classic from Easy to Expert, Killer with its sum cages, and Rescue, where you save a puzzle someone else got wrong.' },
+        { title: 'Three ways to play', body: 'Classic from Easy to Extreme, Killer with its sum cages, and Rescue, where you save a puzzle someone else got wrong.' },
         { title: 'Pick up where you left off', body: 'Every puzzle auto-saves, so a game survives the phone going in your pocket.' },
         { title: 'A daily challenge', body: 'One shared puzzle a day, with a streak that only grows if you keep showing up.' },
         { title: 'Nothing you did not ask for', body: 'No ads mid-puzzle, no forced sign-up, no feed to scroll. Just the grid.' },
@@ -117,8 +103,8 @@ export const home: Record<Lang, HomeCopy> = {
       items: [
         { q: 'Is One Sudoku free?', a: 'Yes. One Sudoku is free to download and play, with unobtrusive ads that never interrupt a puzzle. No account required.' },
         { q: 'Can I play sudoku offline, without Wi‑Fi?', a: 'Completely. Puzzles are generated on your device, so you can play anywhere — on a plane, on the subway, or with no signal at all. No internet connection is ever needed.' },
-        { q: 'What game modes are there?', a: 'Three kinds of sudoku: Classic, Killer, where cages with sums replace the given numbers, and Rescue, where you take over a badly solved puzzle and fix it. Alongside them is Haunted Manor, a Halloween logic puzzle in which you hide one ghost on every floor, in every hall and in every room, with no two ghosts touching.' },
-        { q: 'What difficulty levels are there?', a: 'Classic has four difficulty levels — Easy, Medium, Hard, and Expert — so it works for both newcomers and experienced solvers. Killer and Rescue have their own levels, and Haunted Manor comes in three sizes: Cottage, Manor, and Castle.' },
+        { q: 'What game modes are there?', a: 'Three kinds of sudoku: Classic, Killer, where cages with sums replace the given numbers, and Rescue, where you take over a badly solved puzzle and fix it.' },
+        { q: 'What difficulty levels are there?', a: 'Classic has six difficulty levels — Easy, Medium, Hard, Expert, Master, and Extreme — so it works for both newcomers and experienced solvers. Killer has four levels and Rescue has three.' },
         { q: 'What is the Daily Challenge?', a: 'Every day there is one fresh puzzle that is the same for every player worldwide. Solve it each day to build and keep your streak.' },
         { q: 'Can I play One Sudoku without ads?', a: 'Yes, with Premium. To keep the app free, the free version shows a small banner at the bottom of the screen and a short full-screen ad after every third finished puzzle — never while you are playing. You can also watch an optional video for extra hints. Premium removes every ad, and it is a small way to support One Sudoku so new puzzles and updates keep coming: $0.99 a month, $9.99 a year, or $29.99 once.' },
         { q: 'Is One Sudoku available on Android?', a: 'Yes. One Sudoku is available on the App Store for iPhone and iPad, and on Google Play for Android phones and tablets.' },
@@ -142,14 +128,13 @@ export const home: Record<Lang, HomeCopy> = {
       body: 'iPhone, iPad ve Android için ücretsiz, internetsiz bir sudoku uygulaması: birkaç sakin dakika, tek bir bulmaca ve dikkatini dağıtacak başka hiçbir şey. Klasik, Killer ve Kurtarma modları, her gün yeni bir bulmaca ve Wi‑Fi gerektirmeyen sınırsız oyun. Hesapsız, karmaşasız.',
     },
     screenshotAlt:
-      'iPhone’da koyu temada One Sudoku ana ekranı: Hayaletli Konak bulmacası, 7 günlük seriyle Günlük Bulmaca, Klasik ve Killer modları.',
+      'iPhone’da koyu temada One Sudoku ana ekranı: Günlük Bulmaca ile Klasik, Killer ve Kurtarma modları.',
     schema: {
       description:
-        'iPhone, iPad ve Android için sade, ücretsiz ve internetsiz bir sudoku uygulaması: Klasik, Killer ve Kurtarma modları, Hayaletli Konak bulmacası, Günlük Bulmaca, akıllı notlar ve sınırsız internetsiz bulmaca.',
+        'iPhone, iPad ve Android için sade, ücretsiz ve internetsiz bir sudoku uygulaması: Klasik, Killer ve Kurtarma modlarıyla zeka ve sayı oyunları, Günlük Bulmaca, akıllı notlar ve sınırsız internetsiz bulmaca.',
       features: [
-        'Dört zorluk seviyeli klasik sudoku (Kolay, Orta, Zor, Uzman)',
+        'Altı zorluk seviyeli klasik sudoku (Kolay, Orta, Zor, Uzman, Usta, Ekstrem)',
         'Killer Sudoku ve Sudoku Kurtarma modu',
-        'Hayaletli Konak: hayalet yerleştirmeli bir mantık bulmacası',
         'Seri tutan Günlük Bulmaca',
         'Sınırsız internetsiz bulmaca',
         'Kalem notları, sınırsız geri alma, otomatik kayıt',
@@ -163,23 +148,11 @@ export const home: Record<Lang, HomeCopy> = {
       { label: 'Tamamen internetsiz', sub: 'Bulmacalar cihazında üretilir' },
       { label: 'iPhone, iPad ve Android', sub: 'Her ekranda aynı uygulama' },
     ],
-    manor: {
-      badge: 'Cadılar Bayramı’na özel',
-      title: 'Hayaletli Konak',
-      body: 'Sudoku’nun hemen yanında duran ürkütücü bir mantık bulmacası. Her kata, her koridora ve her odaya bir hayalet sakla. İki hayalet asla birbirine değmesin, çapraz bile.',
-      points: [
-        'Üç boyut: Cottage, Manor ve Castle',
-        'Sadece mantıkla çözülür, tahmin gerekmez',
-        'Zamanlayıcı yok, acele yok; ipuçları bir sonraki adımı gösterir',
-      ],
-      link: 'Hayaletli Konak nasıl çözülür',
-      gridLabel: 'Çözülmüş 6×6 bir Hayaletli Konak: altı renkli oda, her birinde bir hayalet.',
-    },
     features: {
       title: 'Sudoku sevenler için',
       sub: 'Her ayrıntı, dikkatini asıl önemli olana vermen için tasarlandı: bulmacayı çözmek.',
       items: [
-        { title: 'Klasik, Killer ve Kurtarma sudoku', body: 'Kolay’dan Uzman’a klasik 9×9, toplam kafesli Killer ve kötü çözülmüş bir bulmacayı devralıp kurtardığın Kurtarma modu.' },
+        { title: 'Klasik, Killer ve Kurtarma sudoku', body: 'Kolay’dan Ekstrem’e klasik 9×9, toplam kafesli Killer ve kötü çözülmüş bir bulmacayı devralıp kurtardığın Kurtarma modu.' },
         { title: 'Günde bir sudoku', body: 'Günlük Bulmaca: her gün, dünyadaki tüm oyuncular için aynı olan yeni bir bulmaca. Serini her gün bir çözümle büyüt.' },
         { title: 'Sade tasarım, koyu tema', body: 'Açık ya da koyu, telefonuna göre. Reklamlar bulmacayı asla bölmez, zorunlu kayıt yok.' },
         { title: 'İnternetsiz oyna, Wi‑Fi gerekmez', body: 'Bulmacalar cihazında üretilir. Uçakta, metroda ya da çekmeyen bir yerde, bağlantı olmadan oyna.' },
@@ -191,7 +164,7 @@ export const home: Record<Lang, HomeCopy> = {
       title: 'İçeriden bir bakış',
       sub: 'iPhone, iPad ve Android’de aynı sade arayüz.',
       points: [
-        { title: 'Üç oyun türü', body: 'Kolay’dan Uzman’a Klasik, toplam kafesli Killer ve başkasının yanlış çözdüğü bir bulmacayı kurtardığın Kurtarma.' },
+        { title: 'Üç oyun türü', body: 'Kolay’dan Ekstrem’e Klasik, toplam kafesli Killer ve başkasının yanlış çözdüğü bir bulmacayı kurtardığın Kurtarma.' },
         { title: 'Kaldığın yerden devam et', body: 'Her bulmaca otomatik kaydedilir; telefon cebe girse de oyun kaybolmaz.' },
         { title: 'Günlük bulmaca', body: 'Günde bir ortak bulmaca ve sadece her gün geldiğinde büyüyen bir seri.' },
         { title: 'İstemediğin hiçbir şey yok', body: 'Bulmaca ortasında reklam yok, zorunlu kayıt yok, kaydırılacak bir akış yok. Sadece tahta.' },
@@ -216,8 +189,8 @@ export const home: Record<Lang, HomeCopy> = {
         { q: 'One Sudoku ücretsiz mi?', a: 'Evet. One Sudoku’yu indirmek ve oynamak ücretsiz; reklamlar rahatsız etmez ve bulmacayı asla bölmez. Hesap gerekmez.' },
         { q: 'Uygulama Türkçe mi?', a: 'Hayır, uygulamanın dili İngilizce. Ama sudoku sayılarla oynanır ve kurallar her dilde aynıdır; bu sitedeki Türkçe rehberler başlaman için yeterli.' },
         { q: 'İnternetsiz, Wi‑Fi olmadan sudoku oynayabilir miyim?', a: 'Tamamen. Bulmacalar cihazında üretilir; uçakta, metroda ya da hiç çekmeyen bir yerde oynayabilirsin. İnternet bağlantısı hiç gerekmez.' },
-        { q: 'Hangi oyun modları var?', a: 'Üç tür sudoku: Klasik; verilen sayılar yerine toplamlı kafeslerin olduğu Killer; ve kötü çözülmüş bir bulmacayı devralıp düzelttiğin Kurtarma (uygulamada “Rescue”). Yanlarında bir de Hayaletli Konak (“Haunted Manor”) var: her kata, her koridora ve her odaya bir hayalet sakladığın, iki hayaletin birbirine değmediği bir mantık bulmacası.' },
-        { q: 'Hangi zorluk seviyeleri var?', a: 'Klasik’te dört seviye var: Kolay, Orta, Zor ve Uzman. Yeni başlayanlara da deneyimlilere de uygun. Killer ve Kurtarma’nın kendi seviyeleri var; Hayaletli Konak ise üç boyutta: Cottage, Manor ve Castle.' },
+        { q: 'Hangi oyun modları var?', a: 'Üç tür sudoku: Klasik; verilen sayılar yerine toplamlı kafeslerin olduğu Killer; ve kötü çözülmüş bir bulmacayı devralıp düzelttiğin Kurtarma (uygulamada “Rescue”).' },
+        { q: 'Hangi zorluk seviyeleri var?', a: 'Klasik’te altı seviye var: Kolay, Orta, Zor, Uzman, Usta ve Ekstrem. Yeni başlayanlara da deneyimlilere de uygun. Killer’da dört, Kurtarma’da üç seviye var.' },
         { q: 'Günlük Bulmaca nedir?', a: 'Her gün, dünyadaki tüm oyuncular için aynı olan yeni bir bulmaca. Serini korumak için her gün çöz.' },
         { q: 'One Sudoku’yu reklamsız oynayabilir miyim?', a: 'Evet, Premium ile. Uygulamayı ücretsiz tutmak için ekranın altında küçük bir banner ve her üç bitmiş bulmacadan sonra kısa bir tam ekran reklam gösterilir; oyun sırasında asla. İstersen ekstra ipucu için video izleyebilirsin. Premium tüm reklamları kaldırır ve uygulamaya küçük bir destek olur; böylece yeni bulmacalar ve güncellemeler gelmeye devam eder. Aylık, yıllık ya da tek seferlik; bölgendeki fiyat satın almadan önce uygulamada gösterilir.' },
         { q: 'Android’de var mı?', a: 'Evet. One Sudoku iPhone ve iPad için App Store’da, Android telefon ve tabletler için Google Play’de.' },
@@ -241,14 +214,13 @@ export const home: Record<Lang, HomeCopy> = {
       body: 'Una app de sudoku gratis y sin conexión para iPhone, iPad y Android: unos minutos tranquilos con un solo puzle y nada más que te distraiga. Sudoku clásico, Killer y Rescate, un Reto Diario y puzles ilimitados sin wifi. Sin cuenta y sin ruido.',
     },
     screenshotAlt:
-      'La pantalla de inicio de One Sudoku en iPhone en modo oscuro, con la Mansión Encantada, el Reto Diario con una racha de 7 días y los modos Clásico y Killer.',
+      'La pantalla de inicio de One Sudoku en iPhone en modo oscuro, con el Reto Diario y los modos Clásico, Killer y Rescate.',
     schema: {
       description:
-        'Una app de sudoku limpia, gratuita y sin conexión para iPhone, iPad y Android, con modos Clásico, Killer y Rescate, la Mansión Encantada, un Reto Diario, notas inteligentes y puzles ilimitados sin conexión.',
+        'Una app de sudoku limpia, gratuita y sin conexión para iPhone, iPad y Android: juegos de números con modos Clásico, Killer y Rescate, un Reto Diario, notas inteligentes y puzles ilimitados sin conexión.',
       features: [
-        'Sudoku clásico con cuatro niveles (Fácil, Medio, Difícil, Experto)',
+        'Sudoku clásico con seis niveles (Fácil, Medio, Difícil, Experto, Maestro, Extremo)',
         'Killer Sudoku y modo Rescate',
-        'La Mansión Encantada, un rompecabezas de lógica con fantasmas',
         'Reto Diario con rachas',
         'Puzles ilimitados sin conexión',
         'Notas de candidatos, deshacer ilimitado, guardado automático',
@@ -262,23 +234,11 @@ export const home: Record<Lang, HomeCopy> = {
       { label: 'Totalmente sin conexión', sub: 'Puzles creados en tu dispositivo' },
       { label: 'iPhone, iPad y Android', sub: 'La misma app en cada pantalla' },
     ],
-    manor: {
-      badge: 'Novedad para Halloween',
-      title: 'La Mansión Encantada',
-      body: 'Un rompecabezas de lógica un poco espeluznante, justo al lado de tu sudoku. Esconde un fantasma en cada planta, en cada pasillo y en cada habitación, y que nunca se toquen dos fantasmas, ni siquiera en diagonal.',
-      points: [
-        'Tres tamaños: Cottage, Manor y Castle',
-        'Se resuelve solo con lógica, sin adivinar',
-        'Sin cronómetro ni prisas: las pistas señalan el siguiente paso',
-      ],
-      link: 'Cómo resolver la Mansión Encantada',
-      gridLabel: 'Una Mansión Encantada de 6×6 resuelta: seis habitaciones de colores, cada una con un fantasma.',
-    },
     features: {
       title: 'Hecho para amantes del sudoku',
       sub: 'Cada detalle está pensado para que te centres en lo importante: resolver el puzle.',
       items: [
-        { title: 'Sudoku Clásico, Killer y Rescate', body: 'Sudoku clásico de 9×9 de Fácil a Experto, las jaulas con sumas del Killer y Rescate, donde recoges un puzle mal resuelto y lo salvas.' },
+        { title: 'Sudoku Clásico, Killer y Rescate', body: 'Sudoku clásico de 9×9 de Fácil a Extremo, las jaulas con sumas del Killer y Rescate, donde recoges un puzle mal resuelto y lo salvas.' },
         { title: 'Un sudoku al día', body: 'El Reto Diario: un puzle nuevo cada día, el mismo para todos los jugadores del mundo. Construye tu racha día a día.' },
         { title: 'Diseño limpio, modo oscuro', body: 'Claro u oscuro, según tu móvil. Los anuncios nunca interrumpen un puzle y no hay registro obligatorio.' },
         { title: 'Juega sin conexión, sin wifi', body: 'Los puzles se generan en tu dispositivo. Juega donde sea, en un avión, en el metro o sin cobertura.' },
@@ -290,7 +250,7 @@ export const home: Record<Lang, HomeCopy> = {
       title: 'Un vistazo por dentro',
       sub: 'La misma interfaz limpia en iPhone, iPad y Android.',
       points: [
-        { title: 'Tres formas de jugar', body: 'Clásico de Fácil a Experto, Killer con sus jaulas de sumas y Rescate, donde salvas un puzle que otro resolvió mal.' },
+        { title: 'Tres formas de jugar', body: 'Clásico de Fácil a Extremo, Killer con sus jaulas de sumas y Rescate, donde salvas un puzle que otro resolvió mal.' },
         { title: 'Sigue donde lo dejaste', body: 'Cada partida se guarda sola, así que sobrevive aunque guardes el móvil en el bolsillo.' },
         { title: 'Un reto diario', body: 'Un puzle compartido al día, con una racha que solo crece si vuelves cada día.' },
         { title: 'Nada que no hayas pedido', body: 'Sin anuncios a mitad de puzle, sin registro obligatorio, sin feed infinito. Solo el tablero.' },
@@ -315,8 +275,8 @@ export const home: Record<Lang, HomeCopy> = {
         { q: '¿One Sudoku es gratis?', a: 'Sí. Descargar y jugar a One Sudoku es gratis, con anuncios discretos que nunca interrumpen un puzle. No necesitas cuenta.' },
         { q: '¿La app está en español?', a: 'No, la app está en inglés. Pero el sudoku se juega con números y las reglas son las mismas en cualquier idioma; las guías en español de esta web bastan para empezar.' },
         { q: '¿Puedo jugar al sudoku sin conexión, sin wifi?', a: 'Por completo. Los puzles se generan en tu dispositivo, así que puedes jugar en cualquier parte: en un avión, en el metro o sin cobertura. Nunca necesitas internet.' },
-        { q: '¿Qué modos de juego hay?', a: 'Tres tipos de sudoku: Clásico; Killer, donde jaulas con sumas sustituyen a los números dados; y Rescate (“Rescue” en la app), donde recoges un puzle mal resuelto y lo arreglas. Junto a ellos está la Mansión Encantada (“Haunted Manor”), un rompecabezas de lógica en el que escondes un fantasma en cada planta, cada pasillo y cada habitación, sin que se toquen dos fantasmas.' },
-        { q: '¿Qué niveles de dificultad hay?', a: 'El Clásico tiene cuatro niveles: Fácil, Medio, Difícil y Experto, así que sirve tanto para principiantes como para expertos. Killer y Rescate tienen sus propios niveles, y la Mansión Encantada tiene tres tamaños: Cottage, Manor y Castle.' },
+        { q: '¿Qué modos de juego hay?', a: 'Tres tipos de sudoku: Clásico; Killer, donde jaulas con sumas sustituyen a los números dados; y Rescate (“Rescue” en la app), donde recoges un puzle mal resuelto y lo arreglas.' },
+        { q: '¿Qué niveles de dificultad hay?', a: 'El Clásico tiene seis niveles: Fácil, Medio, Difícil, Experto, Maestro y Extremo, así que sirve tanto para principiantes como para expertos. Killer tiene cuatro niveles y Rescate, tres.' },
         { q: '¿Qué es el Reto Diario?', a: 'Cada día hay un puzle nuevo que es el mismo para todos los jugadores del mundo. Resuélvelo cada día para construir y mantener tu racha.' },
         { q: '¿Puedo jugar a One Sudoku sin anuncios?', a: 'Sí, con Premium. Para seguir siendo gratis, la versión gratuita muestra un pequeño banner en la parte inferior y un breve anuncio a pantalla completa cada tres puzles terminados, nunca mientras juegas. También puedes ver un vídeo opcional para conseguir pistas extra. Premium quita todos los anuncios y es un pequeño apoyo para que sigan llegando puzles nuevos y actualizaciones: mensual, anual o pago único. El precio de tu región aparece en la app antes de comprar.' },
         { q: '¿Está disponible en Android?', a: 'Sí. One Sudoku está en el App Store para iPhone y iPad, y en Google Play para móviles y tabletas Android.' },
@@ -340,14 +300,13 @@ export const home: Record<Lang, HomeCopy> = {
       body: 'Eine kostenlose Offline-Sudoku-App für iPhone, iPad und Android: ein paar ruhige Minuten mit einem Rätsel und nichts, was dich ablenkt. Klassisches Sudoku, Killer und Rettung, eine tägliche Herausforderung und unbegrenzt Rätsel ohne Internet. Ohne Konto, ohne Schnickschnack.',
     },
     screenshotAlt:
-      'Der Startbildschirm von One Sudoku auf dem iPhone im Dunkelmodus mit dem Spukhaus, der täglichen Herausforderung mit einer 7-Tage-Serie und den Modi Classic und Killer.',
+      'Der Startbildschirm von One Sudoku auf dem iPhone im Dunkelmodus mit der täglichen Herausforderung und den Modi Klassisch, Killer und Rettung.',
     schema: {
       description:
-        'Eine klare, kostenlose Offline-Sudoku-App für iPhone, iPad und Android mit den Modi Klassisch, Killer und Rettung, dem Spukhaus, einer täglichen Herausforderung, smarten Notizen und unbegrenzt Rätseln offline.',
+        'Eine klare, kostenlose Offline-Sudoku-App für iPhone, iPad und Android: Denk- und Zahlenspiele mit den Modi Klassisch, Killer und Rettung, einer täglichen Herausforderung, smarten Notizen und unbegrenzt Rätseln offline.',
       features: [
-        'Klassisches Sudoku in vier Stufen (Leicht, Mittel, Schwer, Experte)',
+        'Klassisches Sudoku in sechs Stufen (Leicht, Mittel, Schwer, Experte, Meister, Extrem)',
         'Killer-Sudoku und Sudoku-Rettung',
-        'Das Spukhaus, ein Logikrätsel mit Geistern',
         'Tägliche Herausforderung mit Serien',
         'Unbegrenzt Rätsel offline',
         'Kandidaten-Notizen, unbegrenztes Rückgängig, automatisches Speichern',
@@ -361,23 +320,11 @@ export const home: Record<Lang, HomeCopy> = {
       { label: 'Komplett offline', sub: 'Rätsel entstehen auf deinem Gerät' },
       { label: 'iPhone, iPad & Android', sub: 'Dieselbe App auf jedem Gerät' },
     ],
-    manor: {
-      badge: 'Neu zu Halloween',
-      title: 'Das Spukhaus',
-      body: 'Ein schaurig-schönes Logikrätsel direkt neben deinem Sudoku. Versteck auf jeder Etage, in jedem Flur und in jedem Raum genau einen Geist, und kein Geist darf einen anderen berühren, auch nicht diagonal.',
-      points: [
-        'Drei Größen: Cottage, Manor und Castle',
-        'Allein mit Logik lösbar, nie durch Raten',
-        'Kein Timer, keine Eile: Tipps zeigen dir den nächsten Schritt',
-      ],
-      link: 'So löst du das Spukhaus',
-      gridLabel: 'Ein gelöstes 6×6-Spukhaus: sechs farbige Räume mit je einem Geist.',
-    },
     features: {
       title: 'Für Sudoku-Fans gemacht',
       sub: 'Jedes Detail soll dich bei dem halten, worum es geht: beim Lösen.',
       items: [
-        { title: 'Sudoku: Klassisch, Killer & Rettung', body: 'Klassisches 9×9 von Leicht bis Experte, Killer mit Summenkäfigen und die Rettung, bei der du ein schlecht gelöstes Rätsel übernimmst und rettest.' },
+        { title: 'Sudoku: Klassisch, Killer & Rettung', body: 'Klassisches 9×9 von Leicht bis Extrem, Killer mit Summenkäfigen und die Rettung, bei der du ein schlecht gelöstes Rätsel übernimmst und rettest.' },
         { title: 'Ein Sudoku am Tag', body: 'Die tägliche Herausforderung: jeden Tag ein neues Rätsel, für alle Spieler weltweit dasselbe. Bau deine Serie Tag für Tag aus.' },
         { title: 'Klares Design, Dunkelmodus', body: 'Hell oder dunkel, passend zu deinem Handy. Werbung unterbricht nie ein Rätsel, und es gibt keine Pflicht-Anmeldung.' },
         { title: 'Offline spielen, ohne Internet', body: 'Die Rätsel entstehen auf deinem Gerät. Spiel überall, im Flugzeug, in der U-Bahn oder im Funkloch.' },
@@ -389,7 +336,7 @@ export const home: Record<Lang, HomeCopy> = {
       title: 'Ein Blick hinein',
       sub: 'Dieselbe klare Oberfläche auf iPhone, iPad und Android.',
       points: [
-        { title: 'Drei Spielarten', body: 'Klassisch von Leicht bis Experte, Killer mit Summenkäfigen und die Rettung, bei der du ein falsch gelöstes Rätsel rettest.' },
+        { title: 'Drei Spielarten', body: 'Klassisch von Leicht bis Extrem, Killer mit Summenkäfigen und die Rettung, bei der du ein falsch gelöstes Rätsel rettest.' },
         { title: 'Weiter, wo du aufgehört hast', body: 'Jedes Rätsel wird automatisch gespeichert, auch wenn das Handy in der Tasche verschwindet.' },
         { title: 'Eine tägliche Herausforderung', body: 'Ein gemeinsames Rätsel pro Tag und eine Serie, die nur wächst, wenn du dranbleibst.' },
         { title: 'Nichts, worum du nicht gebeten hast', body: 'Keine Werbung mitten im Rätsel, keine Pflicht-Anmeldung, kein Feed zum Scrollen. Nur das Gitter.' },
@@ -414,8 +361,8 @@ export const home: Record<Lang, HomeCopy> = {
         { q: 'Ist One Sudoku kostenlos?', a: 'Ja. One Sudoku ist kostenlos zum Laden und Spielen, mit unaufdringlicher Werbung, die nie ein Rätsel unterbricht. Ein Konto brauchst du nicht.' },
         { q: 'Gibt es die App auf Deutsch?', a: 'Nein, die App ist auf Englisch. Sudoku spielt man aber mit Zahlen, und die Regeln sind in jeder Sprache gleich; die deutschen Anleitungen auf dieser Seite reichen für den Einstieg.' },
         { q: 'Kann ich Sudoku offline spielen, ohne Internet?', a: 'Vollständig. Die Rätsel entstehen auf deinem Gerät, du kannst also überall spielen: im Flugzeug, in der U-Bahn oder ganz ohne Empfang. Eine Internetverbindung ist nie nötig.' },
-        { q: 'Welche Spielmodi gibt es?', a: 'Drei Arten Sudoku: Klassisch; Killer, bei dem Käfige mit Summen die Vorgaben ersetzen; und die Rettung („Rescue“ in der App), bei der du ein schlecht gelöstes Rätsel übernimmst und reparierst. Dazu kommt das Spukhaus („Haunted Manor“), ein Logikrätsel, bei dem du auf jeder Etage, in jedem Flur und in jedem Raum einen Geist versteckst, ohne dass sich zwei Geister berühren.' },
-        { q: 'Welche Schwierigkeitsstufen gibt es?', a: 'Klassisch hat vier Stufen: Leicht, Mittel, Schwer und Experte, für Einsteiger wie für erfahrene Rätsler. Killer und Rettung haben eigene Stufen, und das Spukhaus gibt es in drei Größen: Cottage, Manor und Castle.' },
+        { q: 'Welche Spielmodi gibt es?', a: 'Drei Arten Sudoku: Klassisch; Killer, bei dem Käfige mit Summen die Vorgaben ersetzen; und die Rettung („Rescue“ in der App), bei der du ein schlecht gelöstes Rätsel übernimmst und reparierst.' },
+        { q: 'Welche Schwierigkeitsstufen gibt es?', a: 'Klassisch hat sechs Stufen: Leicht, Mittel, Schwer, Experte, Meister und Extrem, für Einsteiger wie für erfahrene Rätsler. Killer hat vier Stufen, die Rettung drei.' },
         { q: 'Was ist die tägliche Herausforderung?', a: 'Jeden Tag gibt es ein neues Rätsel, das für alle Spieler weltweit gleich ist. Löse es täglich, um deine Serie aufzubauen und zu halten.' },
         { q: 'Kann ich One Sudoku ohne Werbung spielen?', a: 'Ja, mit Premium. Damit die App kostenlos bleibt, zeigt die Gratisversion ein kleines Banner am unteren Rand und nach jedem dritten gelösten Rätsel eine kurze Vollbildanzeige, nie während du spielst. Freiwillig kannst du ein Video ansehen, um zusätzliche Tipps zu bekommen. Premium entfernt alle Anzeigen und ist eine kleine Unterstützung, damit neue Rätsel und Updates weiter kommen: monatlich, jährlich oder einmalig. Den Preis für deine Region zeigt die App vor dem Kauf.' },
         { q: 'Gibt es One Sudoku für Android?', a: 'Ja. One Sudoku gibt es im App Store für iPhone und iPad und bei Google Play für Android-Smartphones und -Tablets.' },
@@ -439,14 +386,13 @@ export const home: Record<Lang, HomeCopy> = {
       body: 'Une application de sudoku gratuite et hors ligne pour iPhone, iPad et Android : quelques minutes de calme avec une seule grille et rien d’autre pour vous distraire. Sudoku classique, Killer et Sauvetage, un Défi du jour et des grilles illimitées sans Wi‑Fi. Sans compte, sans encombrement.',
     },
     screenshotAlt:
-      'L’écran d’accueil de One Sudoku sur iPhone en mode sombre, avec le Manoir hanté, le Défi du jour et sa série de 7 jours, et les modes Classic et Killer.',
+      'L’écran d’accueil de One Sudoku sur iPhone en mode sombre, avec le Défi du jour et les modes Classique, Killer et Sauvetage.',
     schema: {
       description:
-        'Une application de sudoku épurée, gratuite et hors ligne pour iPhone, iPad et Android, avec les modes Classique, Killer et Sauvetage, le Manoir hanté, un Défi du jour, des notes intelligentes et des grilles illimitées hors ligne.',
+        'Une application de sudoku épurée, gratuite et hors ligne pour iPhone, iPad et Android : des jeux de chiffres avec les modes Classique, Killer et Sauvetage, un Défi du jour, des notes intelligentes et des grilles illimitées hors ligne.',
       features: [
-        'Sudoku classique en quatre niveaux (Facile, Moyen, Difficile, Expert)',
+        'Sudoku classique en six niveaux (Facile, Moyen, Difficile, Expert, Maître, Extrême)',
         'Killer Sudoku et Sauvetage de Sudoku',
-        'Le Manoir hanté, un casse-tête de logique avec des fantômes',
         'Défi du jour avec séries',
         'Grilles illimitées hors ligne',
         'Notes de candidats, annulation illimitée, sauvegarde automatique',
@@ -460,23 +406,11 @@ export const home: Record<Lang, HomeCopy> = {
       { label: 'Entièrement hors ligne', sub: 'Grilles créées sur l’appareil' },
       { label: 'iPhone, iPad et Android', sub: 'La même app sur chaque écran' },
     ],
-    manor: {
-      badge: 'Nouveau pour Halloween',
-      title: 'Le Manoir hanté',
-      body: 'Un casse-tête de logique un brin effrayant, juste à côté de votre sudoku. Cachez un fantôme à chaque étage, dans chaque couloir et dans chaque pièce, sans que deux fantômes se touchent, même en diagonale.',
-      points: [
-        'Trois tailles : Cottage, Manor et Castle',
-        'Se résout par la logique seule, jamais au hasard',
-        'Pas de chrono, pas de stress : les indices montrent l’étape suivante',
-      ],
-      link: 'Comment résoudre le Manoir hanté',
-      gridLabel: 'Un Manoir hanté 6×6 résolu : six pièces colorées, chacune avec un fantôme.',
-    },
     features: {
       title: 'Pensé pour les amateurs de sudoku',
       sub: 'Chaque détail vous garde concentré sur l’essentiel : résoudre la grille.',
       items: [
-        { title: 'Sudoku classique, Killer et Sauvetage', body: 'Le 9×9 classique de Facile à Expert, les cages à somme du Killer, et le Sauvetage, où vous reprenez une grille mal résolue pour la sauver.' },
+        { title: 'Sudoku classique, Killer et Sauvetage', body: 'Le 9×9 classique de Facile à Extrême, les cages à somme du Killer, et le Sauvetage, où vous reprenez une grille mal résolue pour la sauver.' },
         { title: 'Un sudoku par jour', body: 'Le Défi du jour : une nouvelle grille chaque jour, la même pour tous les joueurs du monde. Construisez votre série, un jour après l’autre.' },
         { title: 'Design épuré, mode sombre', body: 'Clair ou sombre, selon votre téléphone. Les publicités n’interrompent jamais une grille, et aucune inscription n’est imposée.' },
         { title: 'Jouez hors ligne, sans Wi‑Fi', body: 'Les grilles sont générées sur votre appareil. Jouez partout, en avion, dans le métro ou sans réseau.' },
@@ -488,7 +422,7 @@ export const home: Record<Lang, HomeCopy> = {
       title: 'Un aperçu',
       sub: 'La même interface épurée sur iPhone, iPad et Android.',
       points: [
-        { title: 'Trois façons de jouer', body: 'Classique de Facile à Expert, Killer et ses cages à somme, et Sauvetage, où vous réparez une grille que quelqu’un d’autre a ratée.' },
+        { title: 'Trois façons de jouer', body: 'Classique de Facile à Extrême, Killer et ses cages à somme, et Sauvetage, où vous réparez une grille que quelqu’un d’autre a ratée.' },
         { title: 'Reprenez où vous en étiez', body: 'Chaque grille est sauvegardée automatiquement, même quand le téléphone retourne dans la poche.' },
         { title: 'Un défi quotidien', body: 'Une grille partagée par jour, avec une série qui ne grandit que si vous revenez.' },
         { title: 'Rien que vous n’ayez demandé', body: 'Pas de pub en pleine grille, pas d’inscription forcée, pas de fil à faire défiler. Juste la grille.' },
@@ -513,8 +447,8 @@ export const home: Record<Lang, HomeCopy> = {
         { q: 'One Sudoku est-il gratuit ?', a: 'Oui. One Sudoku se télécharge et se joue gratuitement, avec des publicités discrètes qui n’interrompent jamais une grille. Aucun compte n’est nécessaire.' },
         { q: 'L’app est-elle en français ?', a: 'Non, l’app est en anglais. Mais le sudoku se joue avec des chiffres et les règles sont les mêmes dans toutes les langues ; les guides en français de ce site suffisent pour bien démarrer.' },
         { q: 'Puis-je jouer au sudoku hors ligne, sans Wi‑Fi ?', a: 'Entièrement. Les grilles sont générées sur votre appareil : vous pouvez jouer partout, en avion, dans le métro ou sans réseau. Aucune connexion n’est jamais nécessaire.' },
-        { q: 'Quels sont les modes de jeu ?', a: 'Trois types de sudoku : Classique ; Killer, où des cages à somme remplacent les chiffres donnés ; et Sauvetage (« Rescue » dans l’app), où vous reprenez une grille mal résolue pour la corriger. À côté, le Manoir hanté (« Haunted Manor ») est un casse-tête de logique où vous cachez un fantôme à chaque étage, dans chaque couloir et dans chaque pièce, sans que deux fantômes se touchent.' },
-        { q: 'Quels niveaux de difficulté ?', a: 'Le mode Classique a quatre niveaux : Facile, Moyen, Difficile et Expert, pour les débutants comme pour les joueurs aguerris. Killer et Sauvetage ont leurs propres niveaux, et le Manoir hanté existe en trois tailles : Cottage, Manor et Castle.' },
+        { q: 'Quels sont les modes de jeu ?', a: 'Trois types de sudoku : Classique ; Killer, où des cages à somme remplacent les chiffres donnés ; et Sauvetage (« Rescue » dans l’app), où vous reprenez une grille mal résolue pour la corriger.' },
+        { q: 'Quels niveaux de difficulté ?', a: 'Le mode Classique a six niveaux : Facile, Moyen, Difficile, Expert, Maître et Extrême, pour les débutants comme pour les joueurs aguerris. Killer a quatre niveaux, et Sauvetage trois.' },
         { q: 'Qu’est-ce que le Défi du jour ?', a: 'Chaque jour, une nouvelle grille, la même pour tous les joueurs du monde. Résolvez-la chaque jour pour construire et garder votre série.' },
         { q: 'Puis-je jouer à One Sudoku sans publicité ?', a: 'Oui, avec Premium. Pour rester gratuite, la version gratuite affiche une petite bannière en bas de l’écran et une courte publicité plein écran toutes les trois grilles terminées, jamais pendant que vous jouez. Vous pouvez aussi regarder une vidéo facultative pour gagner des indices. Premium supprime toutes les publicités et c’est un petit soutien pour que les nouvelles grilles et les mises à jour continuent d’arriver : au mois, à l’année ou en achat unique. Le prix pour votre région s’affiche dans l’app avant l’achat.' },
         { q: 'One Sudoku est-il disponible sur Android ?', a: 'Oui. One Sudoku est sur l’App Store pour iPhone et iPad, et sur Google Play pour les téléphones et tablettes Android.' },

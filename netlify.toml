@@ -45,6 +45,34 @@
   to = "/blog/"
   status = 301
 
+# Haunted Manor left the app in 2.7.0 (One Sudoku is number games only now), and
+# its guide went with it. Indexed in five languages, so each goes to its own
+# language's blog rather than to a 404.
+[[redirects]]
+  from = "/blog/haunted-manor-ghost-puzzle"
+  to = "/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/tr/blog/hayaletli-konak"
+  to = "/tr/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/es/blog/mansion-encantada"
+  to = "/es/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/de/blog/spukhaus-raetsel"
+  to = "/de/blog/"
+  status = 301
+
+[[redirects]]
+  from = "/fr/blog/manoir-hante"
+  to = "/fr/blog/"
+  status = 301
+
 # Old @astrojs/sitemap output, still submitted in Search Console.
 [[redirects]]
   from = "/sitemap-index.xml"
