@@ -37,18 +37,18 @@ export const home: Record<Lang, HomeCopy> = {
       badge: 'Free on the App Store & Google Play',
       headline: 'The sudoku app.',
       headlineAccent: 'Pure and simple.',
-      body: 'A free, offline sudoku app for iPhone, iPad, and Android: a few quiet minutes with one puzzle and nothing else competing for your attention. Classic, Killer, and Rescue sudoku, a daily challenge, and unlimited puzzles with no Wi‑Fi — no account and no clutter.',
+      body: 'A free, offline sudoku app for iPhone, iPad, and Android: a few quiet minutes with one puzzle and nothing else competing for your attention. Classic, Killer, and Rescue sudoku, a new daily challenge every day, and 8,000+ puzzles with no Wi‑Fi — no account and no clutter.',
     },
     screenshotAlt:
       'The One Sudoku home screen on iPhone in dark mode, showing the Daily Challenge and the Classic, Killer, and Rescue play modes.',
     schema: {
       description:
-        'A clean, free offline sudoku app for iPhone, iPad, and Android: number games with Classic, Killer, and Rescue modes, a daily challenge, smart notes, and unlimited offline puzzles.',
+        'A clean, free offline sudoku app for iPhone, iPad, and Android: number games with Classic, Killer, and Rescue modes, a new daily challenge every day, smart notes, and 8,000+ offline puzzles.',
       features: [
         'Classic sudoku with six difficulty levels (Easy, Medium, Hard, Expert, Master, Extreme)',
         'Killer sudoku and Rescue mode',
         'Daily challenge with streaks',
-        'Unlimited offline puzzles',
+        '8,000+ offline puzzles',
         'Candidate notes, unlimited undo, auto-save',
         'Optional cloud sync with Google, Apple, or email sign-in',
         'Free to play, light and dark themes',
@@ -68,7 +68,7 @@ export const home: Record<Lang, HomeCopy> = {
       sub: 'Every detail is designed to keep you focused on what matters — solving the puzzle.',
       items: [
         { title: 'Classic, Killer & Rescue sudoku', body: 'Classic 9×9 from Easy to Extreme, Killer’s sum cages, and Rescue, where you take over a badly solved puzzle and save it.' },
-        { title: 'One sudoku a day', body: 'The Daily Challenge: a fresh puzzle every day, the same for every player worldwide. Build your streak one solve at a time.' },
+        { title: 'One sudoku a day', body: 'The Daily Challenge: a fresh puzzle every day, the same for every player worldwide. Build your streak one solve at a time. Missed a day? Open the calendar and play it.' },
         { title: 'Clean design, dark mode', body: 'Light or dark, following your phone. Ads never interrupt a puzzle, and there is no forced sign-up.' },
         { title: 'Play offline, no Wi‑Fi needed', body: 'Puzzles are generated on your device. Play anywhere — on a plane, underground, or off the grid — no connection needed.' },
         { title: 'Smart solving tools', body: 'Candidate notes, unlimited undo, and auto-save. Every tool you need, and nothing you don’t.' },
@@ -105,7 +105,7 @@ export const home: Record<Lang, HomeCopy> = {
         { q: 'Can I play sudoku offline, without Wi‑Fi?', a: 'Completely. Puzzles are generated on your device, so you can play anywhere — on a plane, on the subway, or with no signal at all. No internet connection is ever needed.' },
         { q: 'What game modes are there?', a: 'Three kinds of sudoku: Classic, Killer, where cages with sums replace the given numbers, and Rescue, where you take over a badly solved puzzle and fix it.' },
         { q: 'What difficulty levels are there?', a: 'Classic has six difficulty levels — Easy, Medium, Hard, Expert, Master, and Extreme — so it works for both newcomers and experienced solvers. Killer has four levels and Rescue has three.' },
-        { q: 'What is the Daily Challenge?', a: 'Every day there is one fresh puzzle that is the same for every player worldwide. Solve it each day to build and keep your streak.' },
+        { q: 'What is the Daily Challenge?', a: 'Every day there is one fresh puzzle that is the same for every player worldwide. Solve it each day to build and keep your streak. If you miss one, you can still play it later from the calendar.' },
         { q: 'Can I play One Sudoku without ads?', a: 'Yes, with Premium. To keep the app free, the free version shows a small banner at the bottom of the screen and a short full-screen ad after every third finished puzzle — never while you are playing. You can also watch an optional video for extra hints. Premium removes every ad, and it is a small way to support One Sudoku so new puzzles and updates keep coming: $0.99 a month, $9.99 a year, or $29.99 once.' },
         { q: 'Is One Sudoku available on Android?', a: 'Yes. One Sudoku is available on the App Store for iPhone and iPad, and on Google Play for Android phones and tablets.' },
         { q: 'Does One Sudoku have a dark mode?', a: 'Yes. One Sudoku follows your phone’s light or dark appearance, and you can pin either one in Settings.' },
@@ -125,18 +125,18 @@ export const home: Record<Lang, HomeCopy> = {
       badge: 'App Store ve Google Play’de ücretsiz',
       headline: 'Sudoku uygulaması.',
       headlineAccent: 'Sade ve yalın.',
-      body: 'iPhone, iPad ve Android için ücretsiz, internetsiz bir sudoku uygulaması: birkaç sakin dakika, tek bir bulmaca ve dikkatini dağıtacak başka hiçbir şey. Klasik, Killer ve Kurtarma modları, her gün yeni bir bulmaca ve Wi‑Fi gerektirmeyen sınırsız oyun. Hesapsız, karmaşasız.',
+      body: 'iPhone, iPad ve Android için ücretsiz, internetsiz bir sudoku uygulaması: birkaç sakin dakika, tek bir bulmaca ve dikkatini dağıtacak başka hiçbir şey. Klasik, Killer ve Kurtarma modları, her gün yeni bir bulmaca ve Wi‑Fi gerektirmeyen 8.000’den fazla bulmaca. Hesapsız, karmaşasız.',
     },
     screenshotAlt:
       'iPhone’da koyu temada One Sudoku ana ekranı: Günlük Bulmaca ile Klasik, Killer ve Kurtarma modları.',
     schema: {
       description:
-        'iPhone, iPad ve Android için sade, ücretsiz ve internetsiz bir sudoku uygulaması: Klasik, Killer ve Kurtarma modlarıyla sayı oyunları, Günlük Bulmaca, akıllı notlar ve sınırsız internetsiz bulmaca.',
+        'iPhone, iPad ve Android için sade, ücretsiz ve internetsiz bir sudoku uygulaması: Klasik, Killer ve Kurtarma modlarıyla sayı oyunları, her gün yeni bir Günlük Bulmaca, akıllı notlar ve 8.000’den fazla internetsiz bulmaca.',
       features: [
         'Altı zorluk seviyeli klasik sudoku (Kolay, Orta, Zor, Uzman, Usta, Ekstrem)',
         'Killer Sudoku ve Sudoku Kurtarma modu',
         'Seri tutan Günlük Bulmaca',
-        'Sınırsız internetsiz bulmaca',
+        '8.000’den fazla internetsiz bulmaca',
         'Kalem notları, sınırsız geri alma, otomatik kayıt',
         'Google, Apple veya e-posta ile isteğe bağlı eşitleme',
         'Ücretsiz, açık ve koyu tema',
@@ -153,7 +153,7 @@ export const home: Record<Lang, HomeCopy> = {
       sub: 'Her ayrıntı, dikkatini asıl önemli olana vermen için tasarlandı: bulmacayı çözmek.',
       items: [
         { title: 'Klasik, Killer ve Kurtarma sudoku', body: 'Kolay’dan Ekstrem’e klasik 9×9, toplam kafesli Killer ve kötü çözülmüş bir bulmacayı devralıp kurtardığın Kurtarma modu.' },
-        { title: 'Günde bir sudoku', body: 'Günlük Bulmaca: her gün, dünyadaki tüm oyuncular için aynı olan yeni bir bulmaca. Serini her gün bir çözümle büyüt.' },
+        { title: 'Günde bir sudoku', body: 'Günlük Bulmaca: her gün, dünyadaki tüm oyuncular için aynı olan yeni bir bulmaca. Serini her gün bir çözümle büyüt. Bir gün mü kaçırdın? Takvimi aç ve oyna.' },
         { title: 'Sade tasarım, koyu tema', body: 'Açık ya da koyu, telefonuna göre. Reklamlar bulmacayı asla bölmez, zorunlu kayıt yok.' },
         { title: 'İnternetsiz oyna, Wi‑Fi gerekmez', body: 'Bulmacalar cihazında üretilir. Uçakta, metroda ya da çekmeyen bir yerde, bağlantı olmadan oyna.' },
         { title: 'Akıllı çözüm araçları', body: 'Kalem notları, sınırsız geri alma ve otomatik kayıt. İhtiyacın olan her şey, fazlası değil.' },
@@ -191,7 +191,7 @@ export const home: Record<Lang, HomeCopy> = {
         { q: 'İnternetsiz, Wi‑Fi olmadan sudoku oynayabilir miyim?', a: 'Tamamen. Bulmacalar cihazında üretilir; uçakta, metroda ya da hiç çekmeyen bir yerde oynayabilirsin. İnternet bağlantısı hiç gerekmez.' },
         { q: 'Hangi oyun modları var?', a: 'Üç tür sudoku: Klasik; verilen sayılar yerine toplamlı kafeslerin olduğu Killer; ve kötü çözülmüş bir bulmacayı devralıp düzelttiğin Kurtarma (uygulamada “Rescue”).' },
         { q: 'Hangi zorluk seviyeleri var?', a: 'Klasik’te altı seviye var: Kolay, Orta, Zor, Uzman, Usta ve Ekstrem. Yeni başlayanlara da deneyimlilere de uygun. Killer’da dört, Kurtarma’da üç seviye var.' },
-        { q: 'Günlük Bulmaca nedir?', a: 'Her gün, dünyadaki tüm oyuncular için aynı olan yeni bir bulmaca. Serini korumak için her gün çöz.' },
+        { q: 'Günlük Bulmaca nedir?', a: 'Her gün, dünyadaki tüm oyuncular için aynı olan yeni bir bulmaca. Serini korumak için her gün çöz. Kaçırdığın günü sonradan takvimden oynayabilirsin.' },
         { q: 'One Sudoku’yu reklamsız oynayabilir miyim?', a: 'Evet, Premium ile. Uygulamayı ücretsiz tutmak için ekranın altında küçük bir banner ve her üç bitmiş bulmacadan sonra kısa bir tam ekran reklam gösterilir; oyun sırasında asla. İstersen ekstra ipucu için video izleyebilirsin. Premium tüm reklamları kaldırır ve uygulamaya küçük bir destek olur; böylece yeni bulmacalar ve güncellemeler gelmeye devam eder. Aylık, yıllık ya da tek seferlik; bölgendeki fiyat satın almadan önce uygulamada gösterilir.' },
         { q: 'Android’de var mı?', a: 'Evet. One Sudoku iPhone ve iPad için App Store’da, Android telefon ve tabletler için Google Play’de.' },
         { q: 'One Sudoku’da koyu tema var mı?', a: 'Evet. One Sudoku telefonunun açık ya da koyu görünümünü takip eder; istersen Ayarlar’dan (uygulamada “Settings”) birini sabitleyebilirsin.' },
@@ -211,18 +211,18 @@ export const home: Record<Lang, HomeCopy> = {
       badge: 'Gratis en el App Store y Google Play',
       headline: 'La app de sudoku.',
       headlineAccent: 'Simple y sin más.',
-      body: 'Una app de sudoku gratis y sin conexión para iPhone, iPad y Android: unos minutos tranquilos con un solo puzle y nada más que te distraiga. Sudoku clásico, Killer y Rescate, un Reto Diario y puzles ilimitados sin wifi. Sin cuenta y sin ruido.',
+      body: 'Una app de sudoku gratis y sin conexión para iPhone, iPad y Android: unos minutos tranquilos con un solo puzle y nada más que te distraiga. Sudoku clásico, Killer y Rescate, un Reto Diario nuevo cada día y más de 8.000 puzles sin wifi. Sin cuenta y sin ruido.',
     },
     screenshotAlt:
       'La pantalla de inicio de One Sudoku en iPhone en modo oscuro, con el Reto Diario y los modos Clásico, Killer y Rescate.',
     schema: {
       description:
-        'Una app de sudoku limpia, gratuita y sin conexión para iPhone, iPad y Android: juegos de números con modos Clásico, Killer y Rescate, un Reto Diario, notas inteligentes y puzles ilimitados sin conexión.',
+        'Una app de sudoku limpia, gratuita y sin conexión para iPhone, iPad y Android: juegos de números con modos Clásico, Killer y Rescate, un Reto Diario nuevo cada día, notas inteligentes y más de 8.000 puzles sin conexión.',
       features: [
         'Sudoku clásico con seis niveles (Fácil, Medio, Difícil, Experto, Maestro, Extremo)',
         'Killer Sudoku y modo Rescate',
         'Reto Diario con rachas',
-        'Puzles ilimitados sin conexión',
+        'Más de 8.000 puzles sin conexión',
         'Notas de candidatos, deshacer ilimitado, guardado automático',
         'Sincronización opcional con Google, Apple o correo',
         'Gratis, con tema claro y oscuro',
@@ -239,7 +239,7 @@ export const home: Record<Lang, HomeCopy> = {
       sub: 'Cada detalle está pensado para que te centres en lo importante: resolver el puzle.',
       items: [
         { title: 'Sudoku Clásico, Killer y Rescate', body: 'Sudoku clásico de 9×9 de Fácil a Extremo, las jaulas con sumas del Killer y Rescate, donde recoges un puzle mal resuelto y lo salvas.' },
-        { title: 'Un sudoku al día', body: 'El Reto Diario: un puzle nuevo cada día, el mismo para todos los jugadores del mundo. Construye tu racha día a día.' },
+        { title: 'Un sudoku al día', body: 'El Reto Diario: un puzle nuevo cada día, el mismo para todos los jugadores del mundo. Construye tu racha día a día. ¿Te perdiste un día? Abre el calendario y juégalo.' },
         { title: 'Diseño limpio, modo oscuro', body: 'Claro u oscuro, según tu móvil. Los anuncios nunca interrumpen un puzle y no hay registro obligatorio.' },
         { title: 'Juega sin conexión, sin wifi', body: 'Los puzles se generan en tu dispositivo. Juega donde sea, en un avión, en el metro o sin cobertura.' },
         { title: 'Herramientas inteligentes', body: 'Notas de candidatos, deshacer ilimitado y guardado automático. Todo lo que necesitas y nada más.' },
@@ -277,7 +277,7 @@ export const home: Record<Lang, HomeCopy> = {
         { q: '¿Puedo jugar al sudoku sin conexión, sin wifi?', a: 'Por completo. Los puzles se generan en tu dispositivo, así que puedes jugar en cualquier parte: en un avión, en el metro o sin cobertura. Nunca necesitas internet.' },
         { q: '¿Qué modos de juego hay?', a: 'Tres tipos de sudoku: Clásico; Killer, donde jaulas con sumas sustituyen a los números dados; y Rescate (“Rescue” en la app), donde recoges un puzle mal resuelto y lo arreglas.' },
         { q: '¿Qué niveles de dificultad hay?', a: 'El Clásico tiene seis niveles: Fácil, Medio, Difícil, Experto, Maestro y Extremo, así que sirve tanto para principiantes como para expertos. Killer tiene cuatro niveles y Rescate, tres.' },
-        { q: '¿Qué es el Reto Diario?', a: 'Cada día hay un puzle nuevo que es el mismo para todos los jugadores del mundo. Resuélvelo cada día para construir y mantener tu racha.' },
+        { q: '¿Qué es el Reto Diario?', a: 'Cada día hay un puzle nuevo que es el mismo para todos los jugadores del mundo. Resuélvelo cada día para construir y mantener tu racha. Si te pierdes uno, puedes jugarlo después desde el calendario.' },
         { q: '¿Puedo jugar a One Sudoku sin anuncios?', a: 'Sí, con Premium. Para seguir siendo gratis, la versión gratuita muestra un pequeño banner en la parte inferior y un breve anuncio a pantalla completa cada tres puzles terminados, nunca mientras juegas. También puedes ver un vídeo opcional para conseguir pistas extra. Premium quita todos los anuncios y es un pequeño apoyo para que sigan llegando puzles nuevos y actualizaciones: mensual, anual o pago único. El precio de tu región aparece en la app antes de comprar.' },
         { q: '¿Está disponible en Android?', a: 'Sí. One Sudoku está en el App Store para iPhone y iPad, y en Google Play para móviles y tabletas Android.' },
         { q: '¿One Sudoku tiene modo oscuro?', a: 'Sí. One Sudoku sigue el aspecto claro u oscuro de tu móvil, y puedes fijar uno de los dos en Ajustes (“Settings” en la app).' },
@@ -297,18 +297,18 @@ export const home: Record<Lang, HomeCopy> = {
       badge: 'Kostenlos im App Store und bei Google Play',
       headline: 'Die Sudoku-App.',
       headlineAccent: 'Klar und einfach.',
-      body: 'Eine kostenlose Offline-Sudoku-App für iPhone, iPad und Android: ein paar ruhige Minuten mit einem Rätsel und nichts, was dich ablenkt. Klassisches Sudoku, Killer und Rettung, eine tägliche Herausforderung und unbegrenzt Rätsel ohne Internet. Ohne Konto, ohne Schnickschnack.',
+      body: 'Eine kostenlose Offline-Sudoku-App für iPhone, iPad und Android: ein paar ruhige Minuten mit einem Rätsel und nichts, was dich ablenkt. Klassisches Sudoku, Killer und Rettung, jeden Tag eine neue Herausforderung und über 8.000 Rätsel ohne Internet. Ohne Konto, ohne Schnickschnack.',
     },
     screenshotAlt:
       'Der Startbildschirm von One Sudoku auf dem iPhone im Dunkelmodus mit der täglichen Herausforderung und den Modi Klassisch, Killer und Rettung.',
     schema: {
       description:
-        'Eine klare, kostenlose Offline-Sudoku-App für iPhone, iPad und Android: Zahlenspiele mit den Modi Klassisch, Killer und Rettung, einer täglichen Herausforderung, smarten Notizen und unbegrenzt Rätseln offline.',
+        'Eine klare, kostenlose Offline-Sudoku-App für iPhone, iPad und Android: Zahlenspiele mit den Modi Klassisch, Killer und Rettung, jeden Tag einer neuen Herausforderung, smarten Notizen und über 8.000 Rätseln offline.',
       features: [
         'Klassisches Sudoku in sechs Stufen (Leicht, Mittel, Schwer, Experte, Meister, Extrem)',
         'Killer-Sudoku und Sudoku-Rettung',
         'Tägliche Herausforderung mit Serien',
-        'Unbegrenzt Rätsel offline',
+        'Über 8.000 Rätsel offline',
         'Kandidaten-Notizen, unbegrenztes Rückgängig, automatisches Speichern',
         'Optionale Synchronisierung mit Google, Apple oder E-Mail',
         'Kostenlos, helles und dunkles Design',
@@ -325,7 +325,7 @@ export const home: Record<Lang, HomeCopy> = {
       sub: 'Jedes Detail soll dich bei dem halten, worum es geht: beim Lösen.',
       items: [
         { title: 'Sudoku: Klassisch, Killer & Rettung', body: 'Klassisches 9×9 von Leicht bis Extrem, Killer mit Summenkäfigen und die Rettung, bei der du ein schlecht gelöstes Rätsel übernimmst und rettest.' },
-        { title: 'Ein Sudoku am Tag', body: 'Die tägliche Herausforderung: jeden Tag ein neues Rätsel, für alle Spieler weltweit dasselbe. Bau deine Serie Tag für Tag aus.' },
+        { title: 'Ein Sudoku am Tag', body: 'Die tägliche Herausforderung: jeden Tag ein neues Rätsel, für alle Spieler weltweit dasselbe. Bau deine Serie Tag für Tag aus. Einen Tag verpasst? Öffne den Kalender und spiel ihn nach.' },
         { title: 'Klares Design, Dunkelmodus', body: 'Hell oder dunkel, passend zu deinem Handy. Werbung unterbricht nie ein Rätsel, und es gibt keine Pflicht-Anmeldung.' },
         { title: 'Offline spielen, ohne Internet', body: 'Die Rätsel entstehen auf deinem Gerät. Spiel überall, im Flugzeug, in der U-Bahn oder im Funkloch.' },
         { title: 'Smarte Werkzeuge', body: 'Kandidaten-Notizen, unbegrenztes Rückgängig und automatisches Speichern. Alles, was du brauchst, und nichts darüber hinaus.' },
@@ -363,7 +363,7 @@ export const home: Record<Lang, HomeCopy> = {
         { q: 'Kann ich Sudoku offline spielen, ohne Internet?', a: 'Vollständig. Die Rätsel entstehen auf deinem Gerät, du kannst also überall spielen: im Flugzeug, in der U-Bahn oder ganz ohne Empfang. Eine Internetverbindung ist nie nötig.' },
         { q: 'Welche Spielmodi gibt es?', a: 'Drei Arten Sudoku: Klassisch; Killer, bei dem Käfige mit Summen die Vorgaben ersetzen; und die Rettung („Rescue“ in der App), bei der du ein schlecht gelöstes Rätsel übernimmst und reparierst.' },
         { q: 'Welche Schwierigkeitsstufen gibt es?', a: 'Klassisch hat sechs Stufen: Leicht, Mittel, Schwer, Experte, Meister und Extrem, für Einsteiger wie für erfahrene Rätsler. Killer hat vier Stufen, die Rettung drei.' },
-        { q: 'Was ist die tägliche Herausforderung?', a: 'Jeden Tag gibt es ein neues Rätsel, das für alle Spieler weltweit gleich ist. Löse es täglich, um deine Serie aufzubauen und zu halten.' },
+        { q: 'Was ist die tägliche Herausforderung?', a: 'Jeden Tag gibt es ein neues Rätsel, das für alle Spieler weltweit gleich ist. Löse es täglich, um deine Serie aufzubauen und zu halten. Einen verpassten Tag kannst du später im Kalender nachspielen.' },
         { q: 'Kann ich One Sudoku ohne Werbung spielen?', a: 'Ja, mit Premium. Damit die App kostenlos bleibt, zeigt die Gratisversion ein kleines Banner am unteren Rand und nach jedem dritten gelösten Rätsel eine kurze Vollbildanzeige, nie während du spielst. Freiwillig kannst du ein Video ansehen, um zusätzliche Tipps zu bekommen. Premium entfernt alle Anzeigen und ist eine kleine Unterstützung, damit neue Rätsel und Updates weiter kommen: monatlich, jährlich oder einmalig. Den Preis für deine Region zeigt die App vor dem Kauf.' },
         { q: 'Gibt es One Sudoku für Android?', a: 'Ja. One Sudoku gibt es im App Store für iPhone und iPad und bei Google Play für Android-Smartphones und -Tablets.' },
         { q: 'Hat One Sudoku einen Dunkelmodus?', a: 'Ja. One Sudoku folgt dem hellen oder dunklen Erscheinungsbild deines Handys, und du kannst eines davon in den Einstellungen („Settings“ in der App) festlegen.' },
@@ -383,18 +383,18 @@ export const home: Record<Lang, HomeCopy> = {
       badge: 'Gratuit sur l’App Store et Google Play',
       headline: 'L’appli de sudoku.',
       headlineAccent: 'Simple et épurée.',
-      body: 'Une application de sudoku gratuite et hors ligne pour iPhone, iPad et Android : quelques minutes de calme avec une seule grille et rien d’autre pour vous distraire. Sudoku classique, Killer et Sauvetage, un Défi du jour et des grilles illimitées sans Wi‑Fi. Sans compte, sans encombrement.',
+      body: 'Une application de sudoku gratuite et hors ligne pour iPhone, iPad et Android : quelques minutes de calme avec une seule grille et rien d’autre pour vous distraire. Sudoku classique, Killer et Sauvetage, un nouveau défi chaque jour et plus de 8 000 grilles sans Wi‑Fi. Sans compte, sans encombrement.',
     },
     screenshotAlt:
       'L’écran d’accueil de One Sudoku sur iPhone en mode sombre, avec le Défi du jour et les modes Classique, Killer et Sauvetage.',
     schema: {
       description:
-        'Une application de sudoku épurée, gratuite et hors ligne pour iPhone, iPad et Android : des jeux de chiffres avec les modes Classique, Killer et Sauvetage, un Défi du jour, des notes intelligentes et des grilles illimitées hors ligne.',
+        'Une application de sudoku épurée, gratuite et hors ligne pour iPhone, iPad et Android : des jeux de chiffres avec les modes Classique, Killer et Sauvetage, un nouveau défi chaque jour, des notes intelligentes et plus de 8 000 grilles hors ligne.',
       features: [
         'Sudoku classique en six niveaux (Facile, Moyen, Difficile, Expert, Maître, Extrême)',
         'Killer Sudoku et Sauvetage de Sudoku',
         'Défi du jour avec séries',
-        'Grilles illimitées hors ligne',
+        'Plus de 8 000 grilles hors ligne',
         'Notes de candidats, annulation illimitée, sauvegarde automatique',
         'Synchronisation facultative avec Google, Apple ou e-mail',
         'Gratuit, thèmes clair et sombre',
@@ -411,7 +411,7 @@ export const home: Record<Lang, HomeCopy> = {
       sub: 'Chaque détail vous garde concentré sur l’essentiel : résoudre la grille.',
       items: [
         { title: 'Sudoku classique, Killer et Sauvetage', body: 'Le 9×9 classique de Facile à Extrême, les cages à somme du Killer, et le Sauvetage, où vous reprenez une grille mal résolue pour la sauver.' },
-        { title: 'Un sudoku par jour', body: 'Le Défi du jour : une nouvelle grille chaque jour, la même pour tous les joueurs du monde. Construisez votre série, un jour après l’autre.' },
+        { title: 'Un sudoku par jour', body: 'Le Défi du jour : une nouvelle grille chaque jour, la même pour tous les joueurs du monde. Construisez votre série, un jour après l’autre. Un jour manqué ? Ouvrez le calendrier et jouez-le.' },
         { title: 'Design épuré, mode sombre', body: 'Clair ou sombre, selon votre téléphone. Les publicités n’interrompent jamais une grille, et aucune inscription n’est imposée.' },
         { title: 'Jouez hors ligne, sans Wi‑Fi', body: 'Les grilles sont générées sur votre appareil. Jouez partout, en avion, dans le métro ou sans réseau.' },
         { title: 'Outils de résolution', body: 'Notes de candidats, annulation illimitée et sauvegarde automatique. Tout ce qu’il faut, rien de plus.' },
@@ -449,7 +449,7 @@ export const home: Record<Lang, HomeCopy> = {
         { q: 'Puis-je jouer au sudoku hors ligne, sans Wi‑Fi ?', a: 'Entièrement. Les grilles sont générées sur votre appareil : vous pouvez jouer partout, en avion, dans le métro ou sans réseau. Aucune connexion n’est jamais nécessaire.' },
         { q: 'Quels sont les modes de jeu ?', a: 'Trois types de sudoku : Classique ; Killer, où des cages à somme remplacent les chiffres donnés ; et Sauvetage (« Rescue » dans l’app), où vous reprenez une grille mal résolue pour la corriger.' },
         { q: 'Quels niveaux de difficulté ?', a: 'Le mode Classique a six niveaux : Facile, Moyen, Difficile, Expert, Maître et Extrême, pour les débutants comme pour les joueurs aguerris. Killer a quatre niveaux, et Sauvetage trois.' },
-        { q: 'Qu’est-ce que le Défi du jour ?', a: 'Chaque jour, une nouvelle grille, la même pour tous les joueurs du monde. Résolvez-la chaque jour pour construire et garder votre série.' },
+        { q: 'Qu’est-ce que le Défi du jour ?', a: 'Chaque jour, une nouvelle grille, la même pour tous les joueurs du monde. Résolvez-la chaque jour pour construire et garder votre série. Un jour manqué se rattrape depuis le calendrier.' },
         { q: 'Puis-je jouer à One Sudoku sans publicité ?', a: 'Oui, avec Premium. Pour rester gratuite, la version gratuite affiche une petite bannière en bas de l’écran et une courte publicité plein écran toutes les trois grilles terminées, jamais pendant que vous jouez. Vous pouvez aussi regarder une vidéo facultative pour gagner des indices. Premium supprime toutes les publicités et c’est un petit soutien pour que les nouvelles grilles et les mises à jour continuent d’arriver : au mois, à l’année ou en achat unique. Le prix pour votre région s’affiche dans l’app avant l’achat.' },
         { q: 'One Sudoku est-il disponible sur Android ?', a: 'Oui. One Sudoku est sur l’App Store pour iPhone et iPad, et sur Google Play pour les téléphones et tablettes Android.' },
         { q: 'One Sudoku a-t-il un mode sombre ?', a: 'Oui. One Sudoku suit l’apparence claire ou sombre de votre téléphone, et vous pouvez fixer l’une ou l’autre dans les Réglages (« Settings » dans l’app).' },

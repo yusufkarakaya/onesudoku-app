@@ -10,7 +10,7 @@ export const GET: APIRoute = async () => {
 
   const body = `# One Sudoku
 
-> One Sudoku is a free, offline sudoku app for iPhone, iPad, and Android. Sudoku and number games: Classic, Killer, and Rescue sudoku, a daily challenge, and unlimited offline puzzles, with no account required.
+> One Sudoku is a free, offline sudoku app for iPhone, iPad, and Android. Sudoku and number games: Classic, Killer, and Rescue sudoku, a new daily challenge every day, and 8,000+ offline puzzles, with no account required.
 
 Key facts:
 
@@ -18,7 +18,7 @@ Key facts:
 - Platforms: iPhone and iPad (App Store), Android phones and tablets (Google Play)
 - Game modes: Classic sudoku; Killer sudoku, where cages with sums replace the given numbers; and Rescue, where the player takes over a badly solved puzzle and fixes it.
 - Difficulty levels: Classic has Easy, Medium, Hard, Expert, Master, and Extreme. Killer has four levels (Easy, Medium, Hard, Expert) and Rescue three (Easy, Medium, Hard).
-- Daily Challenge: one puzzle a day, the same for every player worldwide, with a streak for solving it each day.
+- Daily Challenge: one puzzle a day, the same for every player worldwide, with a streak for solving it each day. Missed days can be played from the calendar.
 - Offline: the apps generate puzzles on the device and need no internet connection.
 - Accounts: optional. Everything can be played as a guest; signing in with Google, Apple, or email syncs progress and streaks across devices.
 - Features: candidate notes, unlimited undo, auto-save, hints, light and dark themes.
